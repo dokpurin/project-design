@@ -6,7 +6,7 @@ This is an initial delivery plan, not a schedule or a release-status report. No 
 
 | Stage | Planned scope | Exit criteria |
 | --- | --- | --- |
-| 0 — Design baseline | Agree on logical model, layer boundaries, licensing, repository setup and security model; review prior implementation | Decisions recorded; implementation gaps identified |
+| 0 — Design baseline | Agree on logical model, layer boundaries, licensing, repository setup and security model; define the initial implementation scope | Decisions recorded; initial implementation requirements identified |
 | 1 — Docker foundation | Control Plane, authenticated Go Agent, Standalone Adapter, platform registration, capability discovery, jobs, basic resources, secrets, logs and audit | A single Docker host can be registered and operated securely; contract and integration tests pass |
 | 2 — Application delivery | Project/Application/Environment/Deployment Target, Compose deployment, image build/pull, domain routing, HTTPS, update and operational status | Representative web app deployed end to end; errors, retries and failure recovery tested |
 | 3 — Swarm and multiple environments | Independent Swarm clusters, service/task/node/stack operations, native rolling updates, multiple environments, explicit migration | Standalone and Swarm work independently; migration and failure boundaries verified |

@@ -25,7 +25,7 @@ This repository defines the direction and shared architecture of Dokpurin, a sel
 
 ## Status
 
-Initial design baseline; implementation status has not been audited. The source designs originated in the earlier docker-paas project. Design examples are not published APIs. Open questions remain unresolved until recorded as decisions.
+Dokpurin is a new, independent project in its initial design stage. This repository defines its design baseline; it does not claim that any features have been implemented. Design examples are not published APIs. Open questions remain unresolved until recorded as decisions.
 
 English is the primary language. Japanese translations are maintained alongside the corresponding documents.
 

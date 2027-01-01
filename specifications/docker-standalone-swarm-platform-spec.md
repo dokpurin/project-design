@@ -171,7 +171,7 @@ Prefer REST API documented with OpenAPI.
 /api/v1/jobs
 ```
 
-Native operations may use separate APIs. If legacy endpoints such as `/api/v1/docker-environments` exist, evaluate compatibility before migration. Long-running operations return Job IDs for separate status retrieval.
+Native operations may use separate APIs. Define initial API contracts using the common management model; consider compatibility for future API changes. Long-running operations return Job IDs for separate status retrieval.
 
 ## 13. Network and Storage
 
@@ -206,7 +206,7 @@ Prioritize Standalone registration/connectivity, Docker Engine information, cont
 
 ## 19. Open Questions
 
-Agent auto-update; Build Worker placement/scaling; registry ownership; multiple Swarm Managers; standard volume backup approach; Traefik management scope; descriptor versioning; migration from existing database schema.
+Agent auto-update; Build Worker placement/scaling; registry ownership; multiple Swarm Managers; standard volume backup approach; Traefik management scope; descriptor versioning; initial database schema and future schema migration policy.
 
 ## 20. Glossary
 

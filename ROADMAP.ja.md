@@ -6,7 +6,7 @@
 
 | 段階 | 計画範囲 | 完了条件 |
 | --- | --- | --- |
-| 0 — 基本設計 | 論理モデル・層の境界・ライセンス・リポジトリ構成・セキュリティモデルの合意、従来実装の調査 | 意思決定・実装との差異を記録 |
+| 0 — 基本設計 | 論理モデル・層の境界・ライセンス・リポジトリ構成・セキュリティモデルの合意、初期実装範囲の定義 | 意思決定と初期実装要件を記録 |
 | 1 — Docker基盤 | Control Plane、認証済みGo Agent、Standalone Adapter、基盤登録、Capability、Job、基本リソース、Secret、ログ、監査 | 単一Dockerホストを安全に登録・操作でき、契約・統合テストを通過 |
 | 2 — アプリ配備 | Project/Application/Environment/Deployment Target、Compose配備、イメージビルド・取得、ドメイン・HTTPS、更新・状態確認 | 代表的なWebアプリの一連の配備、エラー・再試行・復旧を検証 |
 | 3 — Swarm・複数環境 | 独立Swarmクラスタ、Service/Task/Node/Stack操作、ネイティブのローリング更新、複数環境、明示的な移行 | StandaloneとSwarmが独立動作し、移行と障害境界を検証 |

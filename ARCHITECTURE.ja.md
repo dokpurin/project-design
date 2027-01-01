@@ -61,7 +61,7 @@ flowchart LR
 | HTTP/HTTPSルーティング | Traefik |
 | API | REST / OpenAPI |
 
-従来の設計資料を引き継ぐ基本案。具体的なバージョン、配備構成、Registryの管理方式、更新方式は実装時の判断事項とする。
+Dokpurinの初期技術構成の基本案。具体的なバージョン、配備構成、Registryの管理方式、更新方式は実装時の判断事項とする。
 
 ## セキュリティ・運用
 

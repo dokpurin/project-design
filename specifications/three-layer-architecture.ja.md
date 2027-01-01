@@ -6,13 +6,13 @@
 
 ## 1. 文書の位置付け
 
-本書は、Dokpurinが従来のdocker-paasから引き継ぐ長期アーキテクチャの設計基準である。
+本書は、Dokpurinの長期アーキテクチャの設計基準を定義する。
 
 本書で定義する3層アーキテクチャは、Docker Standalone、Docker Swarm、Kubernetesなど、複数の実行基盤を共通の管理モデルから扱うための長期的な構造を示す。
 
 ただし、3層すべてを初期リリースで実装することは要求しない。初期段階ではControl PlaneとPlatform Adapter Layerを中心に実装し、Controller Layerは将来追加できるように設計する。
 
-本書は初期設計基準であり、既存コードに実装済みであることを意味しない。具体的な実装と仕様の整合性は別途確認する。
+本書は初期設計基準であり、実装済みであることを意味しない。今後の実装と仕様の整合性を確認する。
 
 ## 2. 設計目標
 
@@ -112,7 +112,7 @@ Control PlaneはPaaS全体の管理機能を担当する。実行基盤の種類
 
 ### 4.2 管理モデルとの関係
 
-既存の管理モデル設計を基本とし、ProjectとPlatform Environmentを独立した管理対象として扱う。
+本プロジェクトの管理モデル設計を基本とし、ProjectとPlatform Environmentを独立した管理対象として扱う。
 
 - OrganizationはProjectとPlatform Environmentをそれぞれ所有する。
 - ProjectはApplicationやApplication Environmentなどを管理する。
@@ -336,7 +336,7 @@ Controller Layer導入後は、Control Planeから実行基盤への操作要求
 | Phase 6 | Kubernetes Adapter |
 | Phase 7 | Kubernetesネイティブ機能との連携 |
 
-これは推奨順序であり、既存実装の状態や優先順位に応じて調整する。
+これは推奨順序であり、実装の進捗や優先順位に応じて調整する。
 
 ## 9. 設計上の制約と注意事項
 
@@ -360,9 +360,9 @@ Controllerは共通インターフェースを通じて操作する。基盤固�
 
 データベースなどのShared Serviceは、一般的なWebアプリケーションと同じ方法でレプリカ数を増減できるとは限らない。データ整合性、レプリケーション、フェイルオーバーなどを考慮し、サービス種別ごとに対応方針を定める。
 
-## 10. 既存仕様書との関係
+## 10. 関連仕様書との関係
 
-本書は、既存の以下の設計資料を横断する上位アーキテクチャとして位置付ける。
+本書は、以下の設計資料を横断する上位アーキテクチャとして位置付ける。
 
 - `docker-standalone-swarm-platform-spec.md`
 - `platform-management-model.md`
@@ -379,7 +379,7 @@ Controllerは共通インターフェースを通じて操作する。基盤固�
 | `docker-standalone-swarm-platform-spec.md` | Docker Standalone / Swarmの具体的な仕様 |
 | `kubernetes-future-support.md` | Kubernetes対応の段階、API・リソース・ネイティブ機能との連携 |
 
-既存仕様と本書の内容が異なる場合は、直ちに実装を変更せず、確定仕様・実装・Planning資料の優先関係を確認して整合させる。
+関連仕様と本書の内容が異なる場合は、直ちに実装を変更せず、確定仕様・実装・Planning資料の優先関係を確認して整合させる。
 
 ## 11. 採用方針
 

@@ -6,7 +6,7 @@ English | [日本語](three-layer-architecture.ja.md)
 
 ## 1. Document Scope
 
-This document inherits the long-term architecture developed in docker-paas for Dokpurin. The three logical layers support multiple execution platforms including Docker Standalone, Swarm and Kubernetes through one management model. The initial release need not implement all layers: start with Control Plane and Platform Adapter Layer, leaving Controller Layer extensible. This is an initial design baseline, not a claim about existing code; verify consistency with detailed specifications and implementation.
+This document defines the long-term architecture of Dokpurin. The three logical layers support multiple execution platforms including Docker Standalone, Swarm and Kubernetes through one management model. The initial release need not implement all layers: start with Control Plane and Platform Adapter Layer, leaving Controller Layer extensible. This is an initial design baseline, not a claim of implemented functionality; verify consistency with detailed specifications and future implementation.
 
 ## 2. Design Goals
 

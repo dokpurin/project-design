@@ -2,7 +2,7 @@
 
 English | [日本語](README.ja.md)
 
-Initial design baseline inherited from docker-paas, not verified implementation. Read the architecture and roadmap for global boundaries and sequence.
+Initial design baseline for Dokpurin, not a description of implemented functionality. Read the architecture and roadmap for global boundaries and sequence.
 
 - [Three-layer architecture](three-layer-architecture.md)
 - [Platform management model](platform-management-model.md)

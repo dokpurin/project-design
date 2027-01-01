@@ -21,7 +21,7 @@ Define a common management model for integrating multiple execution platforms. O
 4. Do not force platform-specific information into the shared model.
 5. Manage Shared Services independently of applications.
 6. Allow future Kubernetes integration.
-7. Distinguish the logical model from the current database schema.
+7. Distinguish the logical model from its physical database implementation.
 
 ## 3. Management hierarchy
 
@@ -172,7 +172,7 @@ Role names are preliminary; define the final permission matrix during implementa
 
 ## 19. Database Adoption
 
-The logical model is not a claim about an existing database schema. Inspect existing tables such as `docker_environments`, references and API compatibility before migrating. Check data semantics, foreign keys/dependencies, API compatibility, mapping to Platform Environment, user/permission relationships and rollback. Agree on the logical model before incremental schema changes.
+Design the initial database schema from the logical model defined in this document. Define data semantics, foreign keys and dependencies, API contracts, Platform Environment relationships, and user and permission relationships. Agree on the logical model before implementing the physical schema. For future schema changes, verify compatibility, data integrity and rollback procedures.
 
 ## 20. Local Implementation Sequence
 

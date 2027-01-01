@@ -61,7 +61,7 @@ One Platform Environment represents one Docker Engine or one independent cluster
 | HTTP/HTTPS routing | Traefik |
 | API | REST / OpenAPI |
 
-These choices are the inherited design baseline; concrete versions, deployment topology, registry ownership and upgrade mechanisms remain implementation decisions.
+These choices form the initial design baseline; concrete versions, deployment topology, registry ownership and upgrade mechanisms remain implementation decisions.
 
 ## Security and operations
 

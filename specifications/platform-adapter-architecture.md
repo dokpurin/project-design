@@ -219,7 +219,7 @@ internal/
 └── security/
 ```
 
-Logical example only; review existing repository organization before adoption.
+Logical example only; determine the actual package layout during initial implementation design.
 
 ## 20. Versioning and Tests
 
