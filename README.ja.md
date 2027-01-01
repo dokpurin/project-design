@@ -12,7 +12,7 @@
 | [アーキテクチャ](ARCHITECTURE.ja.md) | システム境界と長期構造 |
 | [ロードマップ](ROADMAP.ja.md) | 開発段階案と完了条件 |
 | [文書管理方針](DOCUMENTATION_POLICY.ja.md) | 言語・優先順位・変更ルール |
-| [仕様書](specifications/README.ja.md) | 詳細な技術設計 |
+| **[仕様書](specifications/README.ja.md)** | 詳細な技術設計 |
 | [意思決定](decisions/README.ja.md) | 設計上の意思決定記録 |
 | [提案](proposals/README.ja.md) | レビュー待ちの設計案 |
 | [ドラフト](drafts/README.ja.md) | 検討中のメモ |

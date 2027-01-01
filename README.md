@@ -12,7 +12,7 @@ This repository defines the direction and shared architecture of Dokpurin, a sel
 | [Architecture](ARCHITECTURE.md) | System boundaries and long-term structure |
 | [Roadmap](ROADMAP.md) | Proposed delivery stages and readiness criteria |
 | [Documentation policy](DOCUMENTATION_POLICY.md) | Language, authority and change rules |
-| [Specifications](specifications/README.md) | Detailed technical design |
+| **[Specifications](specifications/README.md)** | Detailed technical design |
 | [Decisions](decisions/README.md) | Architecture decision records |
 | [Proposals](proposals/README.md) | Designs awaiting review |
 | [Drafts](drafts/README.md) | Exploratory notes |
